@@ -1,1 +1,3 @@
-Welcome to the Spunky-Bot wiki!
+Welcome to the Spunky-Bot Wiki!
+
+* [Configuration](https://github.com/urthub/Spunky-Bot/wiki/Configuration)
