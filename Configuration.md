@@ -1,5 +1,3 @@
-# Configuration
-
 ## Modify your Urban Terror Server config file:
 * seta g_logsync "1"
 * seta g_loghits "1"
