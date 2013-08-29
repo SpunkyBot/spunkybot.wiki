@@ -2,7 +2,7 @@
 * seta g_logsync "1"
 * seta g_loghits "1"
 
-#### Modify the Spunky Bot Settings
+#### Modify the Spunky Bot settings
 * Open the file /conf/settings.conf
 * Change if needed the IP address, port and RCON Password
 * Modify the paths to the games.log log file and the rules.conf file
