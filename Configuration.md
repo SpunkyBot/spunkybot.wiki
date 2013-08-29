@@ -4,7 +4,7 @@
 
 #### Modify the Spunky Bot settings
 * Open the file `/conf/settings.conf`
-* Change if needed the IP address, port and RCON Password
+* Change if needed the IP address, port and RCON password
 * Modify the paths to the games.log log file and the `rules.conf` file
 * Start the Bot: `python spunky.py`
 
