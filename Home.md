@@ -1,3 +1,12 @@
-Welcome to the Spunky-Bot Wiki!
+### Spunky Bot
 
-* [Configuration of Spunky-Bot](./wiki/Configuration)
+Spunky Bot is a lightweight game server administration bot and RCON tool. Its purpose is to administrate an Urban Terror 4.1 server and provide statistical data for players.
+
+### Documentation
+
+* Features
+* Installation
+    * Requirements
+    * [Configuration](./wiki/Configuration)
+* Usage
+    * Bot commands
