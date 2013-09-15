@@ -6,7 +6,7 @@ Spunky Bot is a lightweight game server administration bot and RCON tool. Its pu
 
 * Features
 * Installation
-    * Requirements
+    * [Requirements](./wiki/Requirements)
     * [Configuration](./wiki/Configuration)
 * Usage
     * [Bot commands](./wiki/Bot-Commands)
