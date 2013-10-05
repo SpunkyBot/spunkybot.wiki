@@ -1,5 +1,5 @@
 #### Modify your Urban Terror Server config file
-* `seta g_logSync "1"`
+* `seta g_logsync "1"`
 * `seta g_loghits "1"`
 
 #### Modify the Spunky Bot settings
