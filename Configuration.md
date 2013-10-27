@@ -7,6 +7,7 @@
 * Change the IP address, port and RCON Password according to your environment
     * `server_ip` IP address of the game server, `127.0.0.1` is recommended
     * `server_port` Port of the game server, `27960` is the default port for Urban Terror
+    * `rcon_password` Password for RCON access
     * `log_file` Full path of the `games.log` log file of the game server
     * `show_rules` Enable or disable displaying the content of the rules.conf file
     * `rules_frequency` Interval when the rules shall be repeated
