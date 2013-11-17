@@ -15,14 +15,11 @@
     * `task_frequency` Interval when player ping, spectator on full server and player warnings shall be checked
     * `teamkill_autokick` Enable or disable the autokick function for team killing
     * `verbose` Enable or disable debug messages
-    * `iamgod` Enable or disable the option to get Head Admin
 * Modify the paths to the `games.log` log file and the `rules.conf` file
 * Start the Bot: `python spunky.py`
 
 #### First start instruction
-* Set in the config file `/conf/settings.conf` the value `iamgod=1`
-* Start the Bot, connect to your game server and enter in the global chat `!iamgod`. This will give you the admin level "Head Admin"
-* Afterwards set the value `iamgod=0` and restart the Bot (important step!)
+* Connect to your game server and enter in global chat `!iamgod`. This will give you the admin level "Head Admin".
 
 #### Advanced configuration
 * Use [Supervisor](http://supervisord.org) to run Python scripts as a daemon
