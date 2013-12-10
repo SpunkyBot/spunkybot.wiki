@@ -6,8 +6,8 @@ Spunky Bot is supporting Urban Terror 4.1.1 and 4.2.016.
 
 ### Documentation
 
-* Features
-    * [Overview](./wiki/Overview)
+* [Overview](./wiki/Overview)
+* [Features](./wiki/Features)
 * Installation
     * [Requirements](./wiki/Requirements)
     * [Configuration](./wiki/Configuration)
