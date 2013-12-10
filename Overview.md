@@ -1,5 +1,3 @@
-# Features
-
 - Fast, lightweight and feature rich
 - Real Time game statistics
 - Several admin levels
