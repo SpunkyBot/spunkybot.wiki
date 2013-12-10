@@ -9,17 +9,16 @@
     * `server_port` Port of the game server, `27960` is the default port for Urban Terror
     * `rcon_password` Password for RCON access
     * `log_file` Full path of the `games.log` log file of the game server
-    * `show_rules` Enable or disable displaying the content of the rules.conf file
-    * `rules_frequency` Interval when the rules shall be repeated
+    * `show_rules` Enable (1) or disable (0) displaying the content of the rules.conf file
+    * `rules_frequency` Interval in seconds when the rules/advertisements shall be repeated
     * `max_ping` Maximum allowed ping, player with higher ping will receive a warning and will be kicked
-    * `task_frequency` Interval when player ping, spectator on full server and player warnings shall be checked
-    * `teamkill_autokick` Enable or disable the autokick function for team killing
-    * `verbose` Enable or disable debug messages
-* Modify the paths to the `games.log` log file and the `rules.conf` file
-* Start the Bot: `python spunky.py`
+    * `task_frequency` Interval in seconds when player ping, spectator on full server and player warnings shall be checked
+    * `teamkill_autokick` Enable (1) or disable (0) the autokick function for team killing
+    * `verbose` Enable (1) or disable (0) debug messages
+* Start the Bot manually: `python spunky.py`
 
 #### First start instruction
-* Connect to your game server and enter in global chat `!iamgod`. This will give you the admin level "Head Admin".
+* Connect to your game server and enter in global chat `!iamgod` to get the admin level "Head Admin". This command is only once available.
 
 #### Advanced configuration
-* Use [Supervisor](http://supervisord.org) to run Python scripts as a daemon
+* Use the provided initscript to run the Spunky Bot as a daemon.
