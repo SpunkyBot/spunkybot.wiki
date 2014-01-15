@@ -18,7 +18,7 @@
 * Start the Bot manually: `python spunky.py`
 
 #### First start instruction
-* Connect to your game server and enter in global chat `!iamgod` to get the admin level "Head Admin". This command is only once available.
+* Connect to your game server and type `!iamgod` in global chat to get the admin level "Head Admin". This command is only once available.
 
 #### Advanced configuration
 * Use the provided initscript to run the Spunky Bot as a daemon.
