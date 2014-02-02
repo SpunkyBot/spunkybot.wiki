@@ -15,6 +15,8 @@
 	- Usage: `!register`
 - **stats** - display current map stats
 	- Usage: `!stats`
+- **spree** - display current kill streak
+	- Usage: `!spree`
 - **teams** - balance teams
 	- Usage: `!teams`
 - **time** - display the current server time
