@@ -11,9 +11,10 @@
     * `log_file` Full path of the `games.log` log file of the game server
     * `show_rules` Enable (1) or disable (0) displaying the content of the rules.conf file
     * `rules_frequency` Interval in seconds when the rules/advertisements shall be repeated
-    * `max_ping` Maximum allowed ping, player with higher ping will receive a warning and will be kicked
+    * `max_ping` Maximum allowed ping, player with higher ping will receive a warning and will be kicked. Set to 0 to disable this feature
     * `task_frequency` Interval in seconds when player ping, spectator on full server and player warnings shall be checked
     * `teamkill_autokick` Enable (1) or disable (0) the autokick function for team killing
+    * `kick_spec_full_server` Warn and kick spectators when more than X players are connected to the server. Set to 0 to disable this feature
     * `verbose` Enable (1) or disable (0) debug messages
 * Start the Bot manually: `python spunky.py`
 
@@ -21,4 +22,4 @@
 * Connect to your game server and type `!iamgod` in global chat to get the admin level "Head Admin". This command is only once available.
 
 #### Advanced configuration
-* Use the provided initscript to run the Spunky Bot as a daemon.
+* Use the provided initscript to run Spunky Bot as a daemon.
