@@ -1,4 +1,5 @@
-- Spunky Bot is running 'out of the box'.
-- There are no other software dependencies.
+- Linux 32-bit or 64-bit operating system
+- Python 2.6.x or 2.7.x
+- Urban Terror 4.1 or 4.2 in the latest version
 
-Only Python 2.6 or 2.7 is required on your Linux server.
+Spunky Bot is running 'out of the box', there are no other software dependencies.
