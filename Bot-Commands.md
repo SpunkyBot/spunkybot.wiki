@@ -13,10 +13,10 @@
 	- Usage: `!hs`
 - **register** - register yourself as a basic user
 	- Usage: `!register`
-- **stats** - display current map stats
-	- Usage: `!stats`
 - **spree** - display current kill streak
 	- Usage: `!spree`
+- **stats** - display current map stats
+	- Usage: `!stats`
 - **teams** - balance teams
 	- Usage: `!teams`
 - **time** - display the current server time
@@ -40,7 +40,7 @@
 - **nextmap** - display the next map in rotation
 	- Usage: `!nextmap`
 - **mute** - mute or unmute a player
-	- Usage: `!mute <name>`
+	- Usage: `!mute <name> [<seconds>]`
 - **shuffleteams** - shuffle the teams
 	- Usage: `!shuffleteams`
 	- Short: `!shuffle`
