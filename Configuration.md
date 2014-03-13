@@ -1,6 +1,10 @@
 #### Modify your Urban Terror Server config file
+Open your server config file: `sudo vi <Path of UrT Server>/server.cfg`
+
+Modify the following parameter:
 * `seta g_logsync "1"`
 * `seta g_loghits "1"`
+
 
 #### Modify the Spunky Bot settings
 * Open the file `/conf/settings.conf`
@@ -21,5 +25,13 @@
 #### First start instruction
 * Connect to your game server and type `!iamgod` in global chat to get the admin level "Head Admin". This command is only once available.
 
+
 #### Advanced configuration
-* Use the provided initscript to run Spunky Bot as a daemon.
+Use the provided initscript to run Spunky Bot as a daemon:
+
+__Installation:__
+- Modify the lines 20-22 of the file __debian_startscript__ to suit where you installed Spunky Bot, and which user is running the Urban Terror server
+- Move the file to /etc/init.d/spunkybot: `sudo mv debian_startscript /etc/init.d/spunkybot`
+- Make it executable: `sudo chmod +x /etc/init.d/spunkybot`
+- Start the Bot at server boot: `sudo update-rc.d spunkybot defaults`
+- Manual start of the Bot: `sudo /etc/init.d/spunkybot start`
