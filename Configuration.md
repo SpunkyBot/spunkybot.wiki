@@ -1,5 +1,5 @@
 #### Modify your Urban Terror Server config file
-Open your server config file: `sudo vi <Path of UrT Server>/server.cfg`
+Open your server config file: `sudo vi /opt/urbanterror/.q3a/q3ut4/server.cfg`
 
 Modify the following parameter:
 * `seta g_logsync "1"`
