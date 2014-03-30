@@ -5,6 +5,7 @@ Modify the following parameter:
 * `seta g_logsync "1"`
 * `seta g_loghits "1"`
 
+Restart the Urban Terror server.
 
 #### Modify the Spunky Bot settings
 * Open the file `/conf/settings.conf`
@@ -14,12 +15,14 @@ Modify the following parameter:
     * `rcon_password` Password for RCON access
     * `log_file` Full path of the `games.log` log file of the game server
     * `show_rules` Enable (1) or disable (0) displaying the content of the rules.conf file
-    * `rules_frequency` Interval in seconds when the rules/advertisements shall be repeated
+    * `rules_frequency` Interval in seconds for repeating the rules/advertisements
+    * `task_frequency` Interval in seconds when player ping, spectator on full server and player warnings shall be checked. Set to 0 to disable this feature
     * `max_ping` Maximum allowed ping, player with higher ping will receive a warning and will be kicked. Set to 0 to disable this feature
-    * `task_frequency` Interval in seconds when player ping, spectator on full server and player warnings shall be checked
     * `teamkill_autokick` Enable (1) or disable (0) the autokick function for team killing
     * `kick_spec_full_server` Warn and kick spectators when more than X players are connected. Set to 0 to disable this feature
     * `verbose` Enable (1) or disable (0) debug messages
+    * `support_lowgravity` Enable (1) or disable (0) support for Low Gravity Server
+    * `gravity` Set the parameter `g_gravity` to the given value, default: 800
 * Start the Bot manually: `python spunky.py`
 
 #### First start instruction
