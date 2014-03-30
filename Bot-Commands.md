@@ -110,9 +110,11 @@
 - **map** - load given map
 	- Usage: `!map <ut4_name>`
 - **maps** - display all available maps
-	- Usage: `!maps`
+	- Usage: `!maps
 - **maprestart** - restart the map
 	- Usage: `!maprestart`
+- **moon** - activate Moon mode (low gravity)
+	- Usage: `!moon <on/off>`
 - **cyclemap** - start next map in rotation
 	- Usage: `!cyclemap`
 - **setnextmap** - set the given map as nextmap
