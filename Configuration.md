@@ -1,7 +1,5 @@
 [» Home](./) / Installation / Configuration
 
-### Configuration
-
 #### Modify your Urban Terror Server config file
 Open your server config file: `sudo vi /opt/urbanterror/.q3a/q3ut4/server.cfg`
 
