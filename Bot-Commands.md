@@ -17,6 +17,8 @@
 	- Usage: `!spree`
 - **stats** - display current map stats
 	- Usage: `!stats`
+- **bombstats** - display bomb stats
+	- Usage: `!bombstats`
 - **teams** - balance teams
 	- Usage: `!teams`
 - **time** - display the current server time
@@ -41,6 +43,8 @@
 	- Usage: `!nextmap`
 - **mute** - mute or unmute a player
 	- Usage: `!mute <name> [<seconds>]`
+- **seen** - display when the player was last seen
+	- Usage: `!seen <name>`
 - **shuffleteams** - shuffle the teams
 	- Usage: `!shuffleteams`
 	- Short: `!shuffle`
@@ -62,7 +66,7 @@
 - **say** - say a message to all players
 	- Usage: `!say <text>`
 - **force** - force a player to the given team
-	- Usage: `!force <name> <blue/red/spec>`
+	- Usage: `!force <name> <blue/red/spec> [<lock>]`
 - **nuke** - nuke a player
 	- Usage: `!nuke <name>`
 - **kick** - kick a player
@@ -71,10 +75,9 @@
 - **warnclear** - clear the user warnings
 	- Usage: `!warnclear <name>`
 	- Short: `!wc <name>`
-- **tempban** - ban a player temporary for given period in hours
-	-  Usage: `!tempban <name> <reason> [<duration in hours>]`
-	-  Short: `!tb <name> <reason> [<duration in hours>]`
-	-  Default ban duration: 1 hour
+- **tempban** - ban a player temporary for the given period
+	-  Usage: `!tempban <name> <duration> [<reason>]`
+	-  Short: `!tb <name> <duration> [<reason>]`
 	-  Max ban duration: 24 hours
 
 
@@ -86,7 +89,6 @@
 	- Usage: `!slap <name> [<amount>]`
 	- Default amount: 1
 	- Max amount: 10
-	- Alternative: `!spank <name> [<amount>]`
 - **swap** - swap teams for player A and B (if in different teams)
 	- Usage: `!swap <playerA> <playerB>`
 - **version** - display the version of the bot
@@ -97,6 +99,9 @@
 	- Usage: `!ci <name>`
 - **ban** - ban a player for 7 days
 	- Usage: `!ban <name> <reason>`
+- **baninfo** - display active bans of a player
+	- Usage: `!baninfo <name>`
+	- Short: `!bi <name>`
 
 
 ### Senior Admin [80]
@@ -107,6 +112,9 @@
 	- Usage: `!kiss`
 - **kill** - kill a player
 	- Usage: `!kill <name>`
+- **lookup** - search for player in database
+	- Usage: `!lookup <name>`
+	- Short: `!l <name>`
 - **map** - load given map
 	- Usage: `!map <ut4_name>`
 - **maps** - display all available maps
