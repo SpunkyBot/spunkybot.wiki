@@ -1,4 +1,4 @@
-[» Home](./) / Bot Commands
+[» Home](./) / Usage / Bot Commands
 
 ### Guest [0]
 
