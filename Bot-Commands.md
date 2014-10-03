@@ -1,3 +1,5 @@
+[» Home](./) / Bot Commands
+
 ### Guest [0]
 
 - **help** - display all available commands
