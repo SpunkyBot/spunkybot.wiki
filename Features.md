@@ -1,3 +1,5 @@
+[» Home](./) / Features
+
 ### Features in a nut-shell
 - Fast, lightweight and feature rich
 - Real Time game statistics
