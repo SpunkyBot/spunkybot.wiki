@@ -1,3 +1,7 @@
+[» Home](./) / Installation / Installation
+
+### Installation
+
 Download the latest version of Spunky Bot from the download section:
 
 `$ wget http://spunkybot.de/download/spunkybot-x.x.x.tar.gz`
