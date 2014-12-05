@@ -21,6 +21,10 @@
 	- Usage: `!stats`
 - **bombstats** - display bomb stats
 	- Usage: `!bombstats`
+- **ctfstats** - display Capture the Flag stats
+	- Usage: `!ctfstats`
+- **freezestats** - display freeze/thawout stats
+	- Usage: `!freezestats`
 - **teams** - balance teams
 	- Usage: `!teams`
 - **time** - display the current server time
@@ -51,9 +55,12 @@
 	- Usage: `!shuffleteams`
 	- Short: `!shuffle`
 - **warn** - warn user
-	- Usage: `!warn <name> <reason>`
-	- Short: `!w <name> <reason>`
+	- Usage: `!warn <name> [<reason>]`
+	- Short: `!w <name> [<reason>]`
 	- Available short form reasons: _tk_, _obj_, _spec_, _ping_, _spam_, _camp_, _lang_,  _racism_
+- **warninfo** - display how many warnings the player has
+	- Usage: `!warninfo <name>`
+	- Short: `!wi <name>`
 
 
 ### Admin [40]
