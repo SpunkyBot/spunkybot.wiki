@@ -20,12 +20,19 @@ Restart the Urban Terror server.
     * `rules_frequency` Interval in seconds for repeating the rules/advertisements
     * `task_frequency` Interval in seconds when player ping, spectator on full server and player warnings shall be checked. Set to 0 to disable this feature
     * `max_ping` Maximum allowed ping, player with higher ping will receive a warning and will be kicked. Set to 0 to disable this feature
-    * `teamkill_autokick` Enable (1) or disable (0) the autokick function for team killing
     * `kick_spec_full_server` Warn and kick spectators when more than X players are connected. Set to 0 to disable this feature
+    * `teamkill_autokick` Enable (1) or disable (0) the autokick function for team killing
+    * `show_country_on_connect` Enable (1) or disable (0) displaying the message "Player connected from..."
+    * `show_first_kill` Enable (1) or disable (0) displaying the message "firstblood" / "first nade kill"
+    * `show_hit_stats_respawn` Enable (1) or disable (0) displaying hit statistics during respawn
+    * `autobalancer` Enable (1) or disable (0) autobalancing of teams at the end of the round/match
+    * `allow_teams_round_end` Enable (1) or disable (0) allowing command !teams only at end of the round/match
     * `verbose` Enable (1) or disable (0) debug messages
     * `support_lowgravity` Enable (1) or disable (0) support for Low Gravity Server
     * `gravity` Set the parameter `g_gravity` to the given value, default: 800
+
 * Start the Bot manually: `python spunky.py`
+
 
 #### First start instruction
 * Connect to your game server and type `!iamgod` in global chat to get the admin level "Head Admin". This command is only once available.
