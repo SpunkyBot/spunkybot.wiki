@@ -1,7 +1,7 @@
 [» Home](./) / Overview
 
 ### Spunky Bot
-Spunky Bot is a game server administration software and RCON tool, supporting Urban Terror 4.1 and 4.2 in the latest version.
+Spunky Bot is a game server administration software and RCON tool, supporting Urban Terror 4.1, 4.2 and 4.3 in the latest version.
 
 Spunky Bot is free and open source, released under the MIT license.
 There are no software requirements, Spunky Bot is running "out of the box".
