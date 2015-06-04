@@ -2,7 +2,7 @@
 
 Spunky Bot is a lightweight game server administration bot and RCON tool. Its purpose is to administrate an [Urban Terror](http://www.urbanterror.info) 4.1 / 4.2 / 4.3 server and to provide statistical data for players.
 
-Spunky Bot is supporting Urban Terror 4.1.1,  4.2.023 and the latest 4.3 release.
+Spunky Bot is supporting Urban Terror 4.1.1,  4.2.023 and the latest 4.3 version.
 
 Your gameserver can be enhanced with the ultimate administration power that Spunky Bot brings!
 The all-in-one server administration bot for Urban Terror gives admins the power to easily manage and administrate their server. It allows players access to statistics and gives powerful options to manage the flow of a game.
