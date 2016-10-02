@@ -3,7 +3,7 @@
 ### Features in a nut-shell
 - Fast, lightweight and feature rich
 - Real Time game statistics
-- Reads the game log file in real time for Urban Terror 4.1.x & 4.2.x
+- Reads the game log file in real time for Urban Terror 4.1, 4.2 & 4.3
 - Different user groups and levels
 - Support of all RCON commands
 - No need to give the RCON password to the members, Spunky Bot deals with the access control
