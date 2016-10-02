@@ -27,6 +27,8 @@
 	- Usage: `!freezestats`
 - **hestats** - display HE grenade kill stats
 	- Usage: `!hestats`
+- **knife** - display knife kill stats
+	- Usage: `!knife`
 - **hits** - display hit stats
 	- Usage: `!hits`
 - **teams** - balance teams
@@ -57,6 +59,8 @@
 	- Short: `!lt [<name>]`
 - **list** - list all connected players
 	- Usage: `!list`
+- **locate** - display geolocation info of the player
+	- Usage: `!locate <name>`
 - **nextmap** - display the next map in rotation
 	- Usage: `!nextmap`
 - **mute** - mute or unmute a player
@@ -71,7 +75,7 @@
 - **warn** - warn user
 	- Usage: `!warn <name> [<reason>]`
 	- Short: `!w <name> [<reason>]`
-	- Available short form reasons: _tk_, _obj_, _spec_, _ping_, _spam_, _camp_, _lang_,  _racism_
+	- Available short form reasons: _tk_, _obj_, _spec_, _ping_, _spam_, _camp_, _lang_,  _racism_, _name_, _skill_, _whiner_
 - **warninfo** - display how many warnings the player has
 	- Usage: `!warninfo <name>`
 	- Short: `!wi <name>`
@@ -108,7 +112,7 @@
 - **warnclear** - clear the user warnings
 	- Usage: `!warnclear <name>`
 	- Short: `!wc <name>`
-- **tempban** - ban a player temporary for the given period
+- **tempban** - ban a player temporary for the given period (1 min to 24 hrs)
 	-  Usage: `!tempban <name> <duration> [<reason>]`
 	-  Short: `!tb <name> <duration> [<reason>]`
 	-  Max ban duration: 24 hours
