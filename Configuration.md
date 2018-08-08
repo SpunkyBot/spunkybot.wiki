@@ -27,6 +27,7 @@ Restart the Urban Terror server.
     * `teamkill_autokick` Enable (1) or disable (0) the autokick function for team killing
     * `noob_autokick` Enable (1) or disable (0) the autokick function of players with low score. Regulars or higher levels will not get kicked
     * `spawnkill_autokick` Enable (1) or disable (0) autokick for spawn killing. Admins or higher levels will not get kicked
+    * `instant_kill_spawnkiller` Enable (1) or disable (0) instant kill for player doing spawn kill. Admins or higher levels will not get killed
     * `bad_words_autokick` Enable (1) or disable (0) autokick for using bad words. Admins or higher levels will not get kicked
     * `show_country_on_connect` Enable (1) or disable (0) displaying the message "Player connected from..."
     * `show_first_kill` Enable (1) or disable (0) displaying the message "firstblood" / "first nade kill"
